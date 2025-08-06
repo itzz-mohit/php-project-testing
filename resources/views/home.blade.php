@@ -9,7 +9,7 @@
 </head>
 
 <body>
-    Home Testingss
+    Home Testing
 </body>
 
 </html>
